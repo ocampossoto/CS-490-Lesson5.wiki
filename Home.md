@@ -2,10 +2,13 @@
 For the in class project 5 we had to create an application that displays nearby restaurants using the For Square API. 
 
 ## What I did
-
+We were given the index page with the basic layout and some JavaScript functionality to retrieve the information from the Four Square API. I added the functionality for the results and the display of the results on the home page.
+ 
 The home page that the user sees:
  ![](https://github.com/ocampossoto/CS-490-Lesson5/blob/master/img/Index.JPG)
-After the user performs a search: 
+
+
+After the user performs a search the script goes through and adds the venues name as the link to the website, the phone number, and the address to each venue: 
 ![](https://github.com/ocampossoto/CS-490-Lesson5/blob/master/img/Search.JPG)
 
 
