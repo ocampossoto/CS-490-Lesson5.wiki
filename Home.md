@@ -8,7 +8,7 @@ The home page that the user sees:
  ![](https://github.com/ocampossoto/CS-490-Lesson5/blob/master/img/index.JPG)
 
 
-After the user performs a search the script goes through and adds the venues name as the link to the website, the phone number, and the address to each venue: 
+After the user performs a search the script goes through and adds the venues name as the link to the website, link to menu, phone number, and the address to each venue: 
 ![](https://github.com/ocampossoto/CS-490-Lesson5/blob/master/img/Search.JPG)
 
 
